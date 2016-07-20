@@ -1,0 +1,4 @@
+Welcome to the OverwatchPatchNotesTLDR wiki!
+<div class="toccolours mw-collapsible" style="width:400px">
+This text is collapsible. {{Lorem}}
+</div>
